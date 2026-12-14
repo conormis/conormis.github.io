@@ -1,0 +1,10 @@
+{
+  "name": "conormis.github.io",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "echo 'Static site: no build step required'",
+    "check:conformance": "node scripts/site-conformance-check.mjs --site-dir . --origin https://www.conormis.com"
+  }
+}
