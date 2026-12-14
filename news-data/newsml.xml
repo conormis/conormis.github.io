@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<newsMessage xmlns="http://iptc.org/std/nar/2006-10-01/">
+  <header>
+    <sent>2026-12-14T00:00:00Z</sent>
+    <origin>www.conormis.com</origin>
+  </header>
+  <itemSet>
+    <newsItem guid="urn:newsml:www.conormis.com:20261214:conormis-launch" version="1" standard="NewsML-G2" standardversion="2.34" conformance="power">
+      <catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_40.xml"/>
+      <itemMeta>
+        <itemClass qcode="ninat:text"/>
+        <provider qcode="nprov:ribose">
+          <name>Ribose</name>
+        </provider>
+        <versionCreated>2026-12-14T00:00:00Z</versionCreated>
+        <pubStatus qcode="stat:usable"/>
+      </itemMeta>
+      <contentMeta>
+        <contentCreated>2026-12-14T00:00:00Z</contentCreated>
+        <language tag="en"/>
+        <headline>Conormis: The digital SDO-in-a-box</headline>
+        <description role="drol:summary">Conormis is the operational platform for standards developing organizations and national standards bodies: committees, documents, ballots, and meetings.</description>
+      </contentMeta>
+      <contentSet>
+        <inlineXML contenttype="application/xhtml+xml">
+          <html xmlns="http://www.w3.org/1999/xhtml">
+            <body>
+              <p>Conormis provides committees, documents, ballots, and meetings as an operational platform for standards developing organizations and national standards bodies. Learn more at <a href="https://www.conormis.com/">www.conormis.com</a>.</p>
+            </body>
+          </html>
+        </inlineXML>
+      </contentSet>
+    </newsItem>
+  </itemSet>
+</newsMessage>

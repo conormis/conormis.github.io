@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page Not Found — Conormis</title>
+<script>
+  (function () {
+    try {
+      var stored = localStorage.getItem("theme");
+      var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      var theme = stored === "light" || stored === "dark" ? stored : (prefersDark ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+      document.documentElement.style.colorScheme = theme;
+    } catch (e) {}
+  })();
+</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">Conormis</a>
+    <div class="header-controls">
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="https://app.conormis.com">App</a>
+        <a href="https://id.conormis.com">Identity</a>
+        <a href="https://github.com/conormis" rel="noopener noreferrer">GitHub</a>
+      </nav>
+      <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle color theme" aria-pressed="false">
+        <span id="theme-toggle-label">Theme</span>
+      </button>
+      <button type="button" id="nav-toggle" class="icon-btn nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">
+        Menu
+      </button>
+    </div>
+  </div>
+</header>
+<main class="hero">
+  <h1>404</h1>
+  <p>The page you requested could not be found.</p>
+  <p><a class="app" href="/">Return to Conormis home</a></p>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-meta">
+      <span>An open source project of <a href="https://www.ribose.com" rel="noopener noreferrer">Ribose</a>.</span>
+      <span>&copy; 2026 Ribose.</span>
+      <span>Content licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">CC BY 4.0</a>.</span>
+    </div>
+    <div class="footer-links">
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+      <a href="https://github.com/conormis" rel="noopener noreferrer">GitHub</a>
+      <a href="/news-data/newsml.xml">NewsML</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>
